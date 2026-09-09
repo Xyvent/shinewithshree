@@ -101,14 +101,43 @@ npm run build
 
 Build steps:
 
-1. `generate:content` — bundles published markdown only
-2. `tinacms build` — generates admin UI into `admin/`
-3. `vite build` — outputs static site to `dist/`
+1. `generate:content` — bundles published markdown only (drafts excluded)
+2. `generate:seo` — writes `public/sitemap.xml`, `public/feed.xml`, and `public/robots.txt`
+3. `tinacms build` — generates admin UI into `public/admin/`
+4. `vite build` — outputs static site to `dist/`
+5. `prerender` — writes crawlable HTML for each public route into `dist/` (meta tags + article body in source)
+
+Site-only build (no Tina admin):
+
+```bash
+npm run build:site
+```
 
 Preview production build:
 
 ```bash
 npm run preview
+```
+
+## SEO & discoverability
+
+Every production build automatically generates:
+
+| Output | Location | Contents |
+|--------|----------|----------|
+| Sitemap | `/sitemap.xml` | Home, listings, all published insights/perspectives, success stories (drafts excluded) |
+| RSS feed | `/feed.xml` | Published insights and perspectives, newest first |
+| Robots | `/robots.txt` | Allow all + sitemap URL from site config |
+| Prerendered HTML | `dist/**/index.html` | Per-route title, description, canonical, Open Graph, Twitter, JSON-LD, and visible article text |
+
+Crawlers can read full article content from **View Source** without executing JavaScript. The React app still hydrates on top for interactive visitors.
+
+Brand URL and SEO defaults come from `src/config/site.ts`. Override the domain with `APP_URL` in `.env` (embedded at build time as `VITE_APP_URL`).
+
+After deploy, submit your sitemap in [Google Search Console](https://search.google.com/search-console):
+
+```
+https://www.shinewithshree.com/sitemap.xml
 ```
 
 ## Deploy (Hostinger)
@@ -163,3 +192,4 @@ src/data/content.generated.ts  # Build-time published content bundle
 tina/config.ts             # Tina collections schema
 admin/                     # Generated Tina admin (after build)
 ```
+syn test

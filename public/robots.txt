@@ -1,4 +1,4 @@
-# https://www.shinewithshree.com — Shree Sharma / Shine With Shree
+# Shree Sharma | Shine With Shree
 User-agent: *
 Allow: /
 

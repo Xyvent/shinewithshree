@@ -2,6 +2,7 @@ node_modules/
 build/
 dist/
 admin/
+.cache/
 coverage/
 .DS_Store
 *.log

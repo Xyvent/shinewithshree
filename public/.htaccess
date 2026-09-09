@@ -5,6 +5,12 @@
   # Tina admin entry point
   RewriteRule ^admin/?$ /admin/index.html [L,R=302]
 
+  # Serve prerendered route directories when present
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}%{REQUEST_URI}/index.html -f
+  RewriteRule ^(.+?)/?$ /$1/index.html [L]
+
   # Serve existing files and directories as-is
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

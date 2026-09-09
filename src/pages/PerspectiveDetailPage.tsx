@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import PageMeta from "../components/PageMeta";
+import ArticleJsonLd from "../components/ArticleJsonLd";
 import ContentDetailLayout from "../components/ContentDetailLayout";
 import { siteConfig } from "../config/site";
 import { getPerspectiveBySlug } from "../data/content.generated";
@@ -35,6 +36,15 @@ export default function PerspectiveDetailPage() {
         path={`/perspectives/${post.slug}`}
         image={post.heroImage}
         type="article"
+        publishedTime={post.date}
+        imageAlt={post.title}
+      />
+      <ArticleJsonLd
+        headline={post.title}
+        description={post.description}
+        path={`/perspectives/${post.slug}`}
+        publishedTime={post.date}
+        image={post.heroImage}
       />
       <ContentDetailLayout post={post} backLabel="All perspectives" backPath="/perspectives" />
     </>

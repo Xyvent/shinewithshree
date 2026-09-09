@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Shree Sharma | Shine With Shree</title>
+    <link>https://www.shinewithshree.com/</link>
+    <description>Shree Sharma — empowerment catalyst and sales leader. Enterprise sales strategy, team conversion, MEDDIC & value-based selling, and leadership coaching across USA, UAE, and Europe. Shine With Shree.</description>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 02 Jul 2026 15:43:42 GMT</lastBuildDate>
+    <atom:link href="https://www.shinewithshree.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title><![CDATA[The Monday Pipeline Trap]]></title>
+      <link>https://www.shinewithshree.com/perspectives/the-monday-pipeline-trap</link>
+      <guid isPermaLink="true">https://www.shinewithshree.com/perspectives/the-monday-pipeline-trap</guid>
+      <pubDate>Tue, 03 Feb 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Why a 'healthy' pipeline on Monday can still miss the quarter—and the one question that fixes your forecast.]]></description>
+    </item>
+    <item>
+      <title><![CDATA[MEDDIC Without the Theater: Making Qualification Actually Move Deals]]></title>
+      <link>https://www.shinewithshree.com/insights/meddic-without-the-theater</link>
+      <guid isPermaLink="true">https://www.shinewithshree.com/insights/meddic-without-the-theater</guid>
+      <pubDate>Thu, 15 Jan 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Most teams treat MEDDIC as a checkbox. Here is how to use it as a living map that creates urgency, surfaces the economic buyer, and shortens enterprise cycles.]]></description>
+    </item>
+  </channel>
+</rss>

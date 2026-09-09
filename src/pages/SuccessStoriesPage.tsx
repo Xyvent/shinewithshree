@@ -1,10 +1,18 @@
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
+import PageMeta from "../components/PageMeta";
+import { siteConfig } from "../config/site";
 import { successStories } from "../data/successStories";
 
 export default function SuccessStoriesPage() {
   return (
+    <>
+      <PageMeta
+        title={`${siteConfig.successStories.title} | ${siteConfig.name}`}
+        description={siteConfig.successStories.description}
+        path="/success-stories"
+      />
     <div className="pt-20 min-h-screen">
       <section className="section-padding pb-12">
         <motion.div
@@ -71,5 +79,6 @@ export default function SuccessStoriesPage() {
         </div>
       </section>
     </div>
+    </>
   );
 }

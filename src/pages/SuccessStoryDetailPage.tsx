@@ -1,6 +1,9 @@
 import { motion } from "motion/react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Building2, CheckCircle2, Globe } from "lucide-react";
+import ArticleJsonLd from "../components/ArticleJsonLd";
+import PageMeta from "../components/PageMeta";
+import { siteConfig } from "../config/site";
 import type { StorySection, SuccessStory } from "../data/successStories";
 import { getStoryBySlug } from "../data/successStories";
 
@@ -137,7 +140,9 @@ export default function SuccessStoryDetailPage() {
 
   if (!story) {
     return (
-      <div className="pt-32 pb-24 section-padding text-center">
+      <>
+        <PageMeta title={`Not found | ${siteConfig.name}`} path="/success-stories" />
+        <div className="pt-32 pb-24 section-padding text-center">
         <p className="text-slate-400 mb-6">This story could not be found.</p>
         <Link
           to="/success-stories"
@@ -147,10 +152,24 @@ export default function SuccessStoryDetailPage() {
           Back to success stories
         </Link>
       </div>
+      </>
     );
   }
 
   return (
+    <>
+      <PageMeta
+        title={`${story.title} | ${siteConfig.name}`}
+        description={story.subtitle}
+        path={`/success-stories/${story.slug}`}
+        type="article"
+        imageAlt={story.title}
+      />
+      <ArticleJsonLd
+        headline={story.title}
+        description={story.subtitle}
+        path={`/success-stories/${story.slug}`}
+      />
     <div className="min-h-screen bg-brand-bg">
       {/* Hero — full-width image + overlay (reference layout) */}
       <header className="relative min-h-[min(52vh,28rem)] md:min-h-[min(56vh,32rem)] w-full overflow-hidden border-b border-white/5">
@@ -225,5 +244,6 @@ export default function SuccessStoryDetailPage() {
         </div>
       </div>
     </div>
+    </>
   );
 }
