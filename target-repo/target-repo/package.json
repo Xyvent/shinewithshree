@@ -1,0 +1,54 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "generate:content": "tsx scripts/generate-content.ts",
+    "generate:seo": "tsx scripts/generate-seo.ts",
+    "prerender": "tsx scripts/prerender.ts",
+    "dev": "tinacms dev -c \"vite --port=3000 --host=0.0.0.0\"",
+    "dev:site": "vite --port=3000 --host=0.0.0.0",
+    "build": "npm run generate:content && npm run generate:seo && tinacms build && vite build && npm run prerender",
+    "build:site": "npm run generate:content && npm run generate:seo && vite build && npm run prerender",
+    "start": "node server.js",
+    "preview": "vite preview",
+    "clean": "rm -rf dist admin public/admin",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^1.29.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@tinacms/cli": "^2.5.2",
+    "@vitejs/plugin-react": "^5.0.4",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "gray-matter": "^4.0.3",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "react-helmet-async": "^3.0.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.14.2",
+    "remark-gfm": "^4.0.1",
+    "tinacms": "^3.9.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.12",
+    "marked": "^15.0.12",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.4.3"
+  },
+  "overrides": {
+    "esbuild": "$esbuild",
+    "lodash": "^4.18.1",
+    "linkify-it": "^5.0.2",
+    "markdown-it": "^14.3.0"
+  }
+}
