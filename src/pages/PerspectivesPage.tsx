@@ -13,7 +13,7 @@ export default function PerspectivesPage() {
         path="/perspectives"
       />
 
-      <div className="pt-20 min-h-screen">
+      <div className="min-h-screen">
         <section className="section-padding pb-12">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -26,13 +26,13 @@ export default function PerspectivesPage() {
               {siteConfig.writing.perspectivesLabel.toUpperCase()}{" "}
               <span className="text-gradient">&amp; FIELD NOTES</span>
             </h1>
-            <p className="mt-6 text-lg text-slate-400 max-w-2xl font-light leading-relaxed">
+            <p className="mt-6 text-lg text-muted max-w-2xl font-light leading-relaxed">
               {siteConfig.writing.perspectivesDescription}
             </p>
           </motion.div>
 
           {perspectives.length === 0 ? (
-            <p className="text-slate-400">No published perspectives yet. Check back soon.</p>
+            <p className="text-muted">No published perspectives yet. Check back soon.</p>
           ) : (
             <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
               {perspectives.map((post) => (

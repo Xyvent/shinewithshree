@@ -28,6 +28,10 @@ async function main() {
 
   const entries: SitemapEntry[] = [
     { loc: absoluteUrl("/", domain), lastmod: toSitemapDate() },
+    { loc: absoluteUrl("/services", domain), lastmod: toSitemapDate() },
+    { loc: absoluteUrl("/about", domain), lastmod: toSitemapDate() },
+    { loc: absoluteUrl("/speaking", domain), lastmod: toSitemapDate() },
+    { loc: absoluteUrl("/contact", domain), lastmod: toSitemapDate() },
     { loc: absoluteUrl("/success-stories", domain), lastmod: toSitemapDate() },
     { loc: absoluteUrl("/insights", domain), lastmod: toSitemapDate(writing.find((p) => p.kind === "insight")?.date) },
     {

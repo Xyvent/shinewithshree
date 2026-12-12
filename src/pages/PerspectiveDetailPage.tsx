@@ -15,7 +15,7 @@ export default function PerspectiveDetailPage() {
       <>
         <PageMeta title={`Not found | ${siteConfig.name}`} path="/perspectives" />
         <div className="pt-32 pb-24 section-padding text-center">
-          <p className="text-slate-400 mb-6">This perspective could not be found.</p>
+          <p className="text-muted mb-6">This perspective could not be found.</p>
           <Link
             to="/perspectives"
             className="inline-flex items-center gap-2 text-brand-accent font-bold hover:underline"

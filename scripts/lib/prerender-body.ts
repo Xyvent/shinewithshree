@@ -47,16 +47,39 @@ export function renderHomeBody(): string {
   return `<main class="prerender-shell">
   <section>
     <p>${siteConfig.tagline}</p>
-    <h1>Helping leaders transform revenue and teams</h1>
-    <p>${siteConfig.seo.defaultDescription}</p>
+    <h1>I help businesses win more customers.</h1>
+    <p>Growth strategy, lead generation, marketing and personal branding for founders and leadership teams, in any industry and anywhere in the world.</p>
     <nav aria-label="Primary">
       <ul>
-        <li><a href="/success-stories">Success stories</a></li>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/speaking">Speaking</a></li>
+        <li><a href="/about">About</a></li>
         <li><a href="/insights">Insights</a></li>
-        <li><a href="/perspectives">Perspectives</a></li>
+        <li><a href="/contact">Book a growth call</a></li>
       </ul>
     </nav>
   </section>
+</main>`;
+}
+
+/** Plain, crawlable body for a marketing page (Services, About, Speaking, Contact). */
+export function renderStaticPageBody(params: { title: string; intro: string; sections?: Array<{ heading: string; items: string[] }> }): string {
+  const sections = (params.sections ?? [])
+    .map(
+      (section) => `<section>
+      <h2>${escapeHtml(section.heading)}</h2>
+      <ul>${section.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+    </section>`,
+    )
+    .join("\n");
+
+  return `<main class="prerender-shell">
+  <header>
+    <h1>${escapeHtml(params.title)}</h1>
+    <p>${escapeHtml(params.intro)}</p>
+  </header>
+  ${sections}
+  <p><a href="/contact">Book a growth call</a></p>
 </main>`;
 }
 

@@ -15,7 +15,7 @@ export default function InsightDetailPage() {
       <>
         <PageMeta title={`Not found | ${siteConfig.name}`} path="/insights" />
         <div className="pt-32 pb-24 section-padding text-center">
-          <p className="text-slate-400 mb-6">This insight could not be found.</p>
+          <p className="text-muted mb-6">This insight could not be found.</p>
           <Link
             to="/insights"
             className="inline-flex items-center gap-2 text-brand-accent font-bold hover:underline"

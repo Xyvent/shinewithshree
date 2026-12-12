@@ -1,12 +1,15 @@
 import { useLayoutEffect } from "react";
 import { useLocation } from "react-router-dom";
 
-/** Scroll to #id on home after route/hash change (React Router does not always scroll to hash). */
+/** Scroll to #id after a route or hash change (React Router does not always scroll to a hash). */
 export function useScrollToHash() {
   const { pathname, hash } = useLocation();
 
   useLayoutEffect(() => {
-    if (pathname !== "/" || !hash) return;
+    if (!hash) {
+      window.scrollTo(0, 0);
+      return;
+    }
     const id = hash.replace(/^#/, "");
     if (!id) return;
 

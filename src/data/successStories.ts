@@ -37,7 +37,7 @@ export const successStories: SuccessStory[] = [
     subtitle: "Digital transformation · enterprise · six-week turnaround",
     tag: "Enterprise sales",
     thumbnailClass:
-      "bg-gradient-to-br from-amber-500/30 via-brand-bg to-slate-900 border-amber-500/20",
+      "bg-midnight",
     thumbnailImage: story1Art,
     heroImage: story1Art,
     impactMetrics: [
@@ -153,7 +153,7 @@ export const successStories: SuccessStory[] = [
     subtitle: "PreSales & sales · mid-to-large enterprise · team-level transformation",
     tag: "Team transformation",
     thumbnailClass:
-      "bg-gradient-to-br from-emerald-500/25 via-brand-bg to-slate-900 border-emerald-500/15",
+      "bg-glow",
     thumbnailImage: story2Art,
     heroImage: story2Art,
     impactMetrics: [
