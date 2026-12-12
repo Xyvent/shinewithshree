@@ -1,48 +1,115 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap');
 @import "tailwindcss";
 
+/*
+  Brand: Shine with Shree — "Midnight & Spark"
+  midnight #180161 · iris #5B3DF5 · glow #B9A6FF · haze #EEEAF7 · spark #D4FF4F · cream #FAF8F3
+*/
 @theme {
-  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Space Grotesk", sans-serif;
-  
-  --color-brand-bg: #0F172A;
-  --color-brand-accent: #EAB308;
-  --color-brand-muted: #64748B;
-  --color-brand-border: #1E293B;
+  --font-sans: "Manrope", "Segoe UI", Arial, sans-serif;
+  --font-display: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+
+  --color-midnight: #180161;
+  --color-iris: #5B3DF5;
+  --color-glow: #B9A6FF;
+  --color-haze: #EEEAF7;
+  --color-spark: #D4FF4F;
+  --color-cream: #FAF8F3;
+  --color-ink: #180161;
+  --color-muted: #635A78;
+  --color-line: #E2DCEF;
+
+  /* Legacy names, remapped to the new brand so older pages follow it */
+  --color-brand-bg: #FAF8F3;
+  --color-brand-accent: #5B3DF5;
+  --color-brand-muted: #635A78;
+  --color-brand-border: #E2DCEF;
 }
 
 @layer base {
   body {
-    @apply bg-brand-bg text-slate-100 font-sans antialiased selection:bg-brand-accent selection:text-brand-bg;
+    @apply bg-cream text-ink font-sans font-medium antialiased selection:bg-spark selection:text-midnight;
   }
 
-  /* In-page links: place section top below fixed header (h-20) + progress bar, not hidden under them */
+  h1, h2, h3 {
+    @apply font-display;
+  }
+
+  /* In-page links: place section top below the sticky header */
   section[id] {
     scroll-margin-top: 5.5rem;
   }
+
+  :focus-visible {
+    outline: 2px solid var(--color-iris);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }
 
+/* Light card used by older pages */
 .glass {
-  @apply bg-white/5 backdrop-blur-md border border-white/10;
+  @apply bg-white border border-line;
 }
 
+/* Older pages used a gradient word; now a plain iris accent */
 .text-gradient {
-  @apply bg-gradient-to-r from-white via-white to-brand-accent bg-clip-text text-transparent;
+  @apply text-iris;
 }
 
 .section-padding {
   @apply py-20 px-6 max-w-7xl mx-auto;
 }
 
+/* Shared building blocks for the new pages */
+.container-site {
+  @apply max-w-[1240px] mx-auto px-6;
+}
+
+.eyebrow {
+  @apply text-[13px] font-extrabold tracking-[0.14em] uppercase text-muted;
+}
+
+.accent-bar {
+  @apply block w-14 h-[5px] rounded-sm bg-spark;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 min-h-[52px] px-7 rounded-full font-bold text-base transition-colors bg-midnight text-white hover:bg-iris;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 min-h-[52px] px-7 rounded-full font-bold text-base transition-colors border-2 border-midnight text-midnight hover:bg-midnight hover:text-white;
+}
+
+.btn-spark {
+  @apply inline-flex items-center justify-center gap-2 min-h-[52px] px-7 rounded-full font-bold text-base transition-colors bg-spark text-midnight font-extrabold hover:bg-white;
+}
+
+.card {
+  @apply bg-white border border-line rounded-3xl p-7;
+}
+
+.pill {
+  @apply inline-flex items-center h-11 px-5 rounded-full font-bold text-[15px];
+}
+
 .content-prose {
-  @apply text-white/95 font-light leading-relaxed text-base md:text-lg;
+  @apply text-ink/90 leading-relaxed text-base md:text-lg;
 
   & h2 {
-    @apply font-display text-2xl md:text-3xl font-bold text-white tracking-tight mt-12 mb-5 first:mt-0;
+    @apply font-display text-2xl md:text-3xl font-extrabold text-ink tracking-tight mt-12 mb-5 first:mt-0;
   }
 
   & h3 {
-    @apply font-display text-xl font-bold text-white tracking-tight mt-8 mb-4;
+    @apply font-display text-xl font-bold text-ink tracking-tight mt-8 mb-4;
   }
 
   & p {
@@ -50,15 +117,15 @@
   }
 
   & strong {
-    @apply text-white font-semibold;
+    @apply text-ink font-bold;
   }
 
   & ul {
-    @apply my-6 space-y-3 list-disc pl-6 marker:text-brand-accent/80 text-slate-200;
+    @apply my-6 space-y-3 list-disc pl-6 marker:text-iris text-ink/90;
   }
 
   & ol {
-    @apply my-6 space-y-3 list-decimal pl-6 marker:text-brand-accent text-slate-200;
+    @apply my-6 space-y-3 list-decimal pl-6 marker:text-iris text-ink/90;
   }
 
   & li {
@@ -66,15 +133,15 @@
   }
 
   & a {
-    @apply text-brand-accent underline underline-offset-4 hover:text-white transition-colors;
+    @apply text-iris underline underline-offset-4 hover:text-midnight transition-colors;
   }
 
   & blockquote {
-    @apply my-8 border-l-2 border-brand-accent/60 pl-6 text-slate-300 italic;
+    @apply my-8 border-l-2 border-glow pl-6 text-muted italic;
   }
 
   & hr {
-    @apply my-10 border-white/10;
+    @apply my-10 border-line;
   }
 
   & table {
@@ -82,15 +149,15 @@
   }
 
   & th {
-    @apply border border-white/10 bg-white/[0.04] px-4 py-3 text-left font-bold text-brand-accent uppercase tracking-wider text-xs;
+    @apply border border-line bg-haze px-4 py-3 text-left font-bold text-ink uppercase tracking-wider text-xs;
   }
 
   & td {
-    @apply border border-white/10 px-4 py-3 text-slate-200;
+    @apply border border-line px-4 py-3 text-ink/90;
   }
 
   & code {
-    @apply rounded bg-white/10 px-1.5 py-0.5 text-sm text-brand-accent;
+    @apply rounded bg-haze px-1.5 py-0.5 text-sm text-iris;
   }
 }
 

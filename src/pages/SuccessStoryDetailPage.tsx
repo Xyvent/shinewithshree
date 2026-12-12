@@ -21,7 +21,7 @@ function SectionBlock({ section, si }: { section: StorySection; si: number }) {
       <p className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-5">{label}</p>
 
       {section.paragraphs.map((p, i) => (
-        <p key={i} className="text-white/95 font-light leading-relaxed text-base md:text-lg mb-5 last:mb-0">
+        <p key={i} className="text-ink/90 font-light leading-relaxed text-base md:text-lg mb-5 last:mb-0">
           {p}
         </p>
       ))}
@@ -31,7 +31,7 @@ function SectionBlock({ section, si }: { section: StorySection; si: number }) {
           {section.bullets.map((item, i) => (
             <li
               key={i}
-              className="flex gap-4 items-start rounded-xl border border-white/10 bg-white/[0.04] px-5 py-4 text-white/95 font-light leading-relaxed text-base md:text-lg"
+              className="flex gap-4 items-start rounded-xl border border-line bg-white px-5 py-4 text-ink/90 font-light leading-relaxed text-base md:text-lg"
             >
               <CheckCircle2 className="w-5 h-5 text-brand-accent shrink-0 mt-0.5" aria-hidden />
               <span>{item}</span>
@@ -41,7 +41,7 @@ function SectionBlock({ section, si }: { section: StorySection; si: number }) {
       ) : (
         section.bullets &&
         section.bullets.length > 0 && (
-          <ul className="mt-4 space-y-3 text-slate-300 font-light text-base md:text-lg leading-relaxed list-disc pl-6 marker:text-brand-accent/80">
+          <ul className="mt-4 space-y-3 text-muted font-light text-base md:text-lg leading-relaxed list-disc pl-6 marker:text-iris">
             {section.bullets.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
@@ -50,7 +50,7 @@ function SectionBlock({ section, si }: { section: StorySection; si: number }) {
       )}
 
       {section.paragraphsAfterBullets?.map((p, i) => (
-        <p key={`after-${i}`} className="mt-6 text-white/95 font-light leading-relaxed text-base md:text-lg">
+        <p key={`after-${i}`} className="mt-6 text-ink/90 font-light leading-relaxed text-base md:text-lg">
           {p}
         </p>
       ))}
@@ -58,7 +58,7 @@ function SectionBlock({ section, si }: { section: StorySection; si: number }) {
       {section.numbered?.map((block, bi) => (
         <div key={bi} className="mt-10 first:mt-6">
           <h3 className="text-xs font-bold text-brand-accent uppercase tracking-[0.2em] mb-4">{block.title}</h3>
-          <ul className="space-y-3 text-slate-200 font-light text-base md:text-lg leading-relaxed list-disc pl-6 marker:text-brand-accent/80">
+          <ul className="space-y-3 text-ink/90 font-light text-base md:text-lg leading-relaxed list-disc pl-6 marker:text-iris">
             {block.items.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
@@ -80,13 +80,13 @@ function StorySidebar({ story }: { story: SuccessStory }) {
   return (
     <aside className="lg:sticky lg:top-28 h-fit space-y-6">
       {story.impactMetrics && story.impactMetrics.length > 0 && (
-        <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
-          <p className="text-[10px] font-bold text-slate-500 uppercase tracking-[0.25em] mb-6">Measurable impact</p>
+        <div className="rounded-2xl border border-line bg-white p-6 md:p-8">
+          <p className="text-[10px] font-bold text-muted uppercase tracking-[0.25em] mb-6">Measurable impact</p>
           <dl className="space-y-5">
             {story.impactMetrics.map((row) => (
-              <div key={row.label} className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 border-b border-white/5 pb-5 last:border-0 last:pb-0">
-                <dt className="text-xs font-bold text-slate-500 uppercase tracking-wider shrink-0">{row.label}</dt>
-                <dd className="font-display text-2xl md:text-3xl font-bold text-white tracking-tight text-right sm:text-right">
+              <div key={row.label} className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4 border-b border-line pb-5 last:border-0 last:pb-0">
+                <dt className="text-xs font-bold text-muted uppercase tracking-wider shrink-0">{row.label}</dt>
+                <dd className="font-display text-2xl md:text-3xl font-bold text-ink tracking-tight text-right sm:text-right">
                   {row.value}
                 </dd>
               </div>
@@ -96,13 +96,13 @@ function StorySidebar({ story }: { story: SuccessStory }) {
       )}
 
       {story.frameworks && story.frameworks.length > 0 && (
-        <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
-          <p className="text-[10px] font-bold text-slate-500 uppercase tracking-[0.25em] mb-5">Frameworks &amp; methodologies</p>
+        <div className="rounded-2xl border border-line bg-white p-6 md:p-8">
+          <p className="text-[10px] font-bold text-muted uppercase tracking-[0.25em] mb-5">Frameworks &amp; methodologies</p>
           <div className="flex flex-wrap gap-2">
             {story.frameworks.map((tag) => (
               <span
                 key={tag}
-                className="px-3 py-2 rounded-full border border-white/15 text-xs font-medium text-white/90 tracking-wide"
+                className="px-3 py-2 rounded-full border border-line text-xs font-medium text-ink tracking-wide"
               >
                 {tag}
               </span>
@@ -123,7 +123,7 @@ function StorySidebar({ story }: { story: SuccessStory }) {
                   <span className="font-bold text-brand-accent uppercase tracking-wider text-[10px]">
                     {row.label}:{" "}
                   </span>
-                  <span className="text-white font-medium uppercase tracking-wide text-sm">{row.value}</span>
+                  <span className="text-ink font-medium uppercase tracking-wide text-sm">{row.value}</span>
                 </div>
               </div>
             );
@@ -143,7 +143,7 @@ export default function SuccessStoryDetailPage() {
       <>
         <PageMeta title={`Not found | ${siteConfig.name}`} path="/success-stories" />
         <div className="pt-32 pb-24 section-padding text-center">
-        <p className="text-slate-400 mb-6">This story could not be found.</p>
+        <p className="text-muted mb-6">This story could not be found.</p>
         <Link
           to="/success-stories"
           className="inline-flex items-center gap-2 text-brand-accent font-bold hover:underline"
@@ -172,7 +172,7 @@ export default function SuccessStoryDetailPage() {
       />
     <div className="min-h-screen bg-brand-bg">
       {/* Hero — full-width image + overlay (reference layout) */}
-      <header className="relative min-h-[min(52vh,28rem)] md:min-h-[min(56vh,32rem)] w-full overflow-hidden border-b border-white/5">
+      <header className="bg-midnight text-white relative min-h-[min(52vh,28rem)] md:min-h-[min(56vh,32rem)] w-full overflow-hidden border-b border-midnight">
         {story.heroImage ? (
           <>
             <img
@@ -180,15 +180,15 @@ export default function SuccessStoryDetailPage() {
               alt=""
               className="absolute inset-0 h-full w-full object-cover object-center scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-slate-950/88 via-slate-950/82 to-brand-bg" />
-            <div className="absolute inset-0 bg-brand-bg/30" />
+            <div className="absolute inset-0 bg-gradient-to-b from-midnight/90 via-midnight/85 to-midnight" />
+            <div className="absolute inset-0 bg-midnight/30" />
           </>
         ) : (
           <div className={`absolute inset-0 ${story.thumbnailClass}`}>
-            <div className="absolute inset-0 bg-gradient-to-b from-brand-bg/50 via-brand-bg/90 to-brand-bg" />
+            <div className="absolute inset-0 bg-midnight" />
           </div>
         )}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[min(100%,520px)] h-px bg-gradient-to-r from-transparent via-brand-accent to-transparent" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[min(100%,520px)] h-px bg-gradient-to-r from-transparent via-spark to-transparent" />
 
         <div className="relative z-10 flex h-full min-h-[inherit] flex-col justify-end section-padding pb-12 pt-28 md:pb-16 md:pt-32">
           <motion.div
@@ -199,7 +199,7 @@ export default function SuccessStoryDetailPage() {
           >
             <Link
               to="/success-stories"
-              className="inline-flex items-center gap-2 text-xs font-bold text-white/90 hover:text-brand-accent transition-colors mb-8 uppercase tracking-[0.2em]"
+              className="inline-flex items-center gap-2 text-xs font-bold text-white/90 hover:text-spark transition-colors mb-8 uppercase tracking-[0.2em]"
             >
               <ArrowLeft className="w-4 h-4" />
               All stories
@@ -208,7 +208,7 @@ export default function SuccessStoryDetailPage() {
               {story.title}
             </h1>
             {story.subtitle ? (
-              <p className="mt-5 max-w-2xl text-base text-slate-300 font-light md:text-lg">{story.subtitle}</p>
+              <p className="mt-5 max-w-2xl text-base text-glow font-light md:text-lg">{story.subtitle}</p>
             ) : null}
           </motion.div>
         </div>
@@ -232,7 +232,7 @@ export default function SuccessStoryDetailPage() {
             >
               <Link
                 to="/success-stories"
-                className="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-white/15 font-bold text-sm text-white hover:bg-white/[0.06] transition-colors"
+                className="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-line font-bold text-sm text-ink hover:bg-haze transition-colors"
               >
                 <ArrowLeft className="w-4 h-4" />
                 More success stories

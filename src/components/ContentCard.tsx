@@ -26,16 +26,16 @@ export default function ContentCard({ post, basePath }: ContentCardProps) {
     >
       <Link
         to={`${basePath}/${post.slug}`}
-        className="group block rounded-[2rem] border border-white/5 bg-white/[0.02] overflow-hidden hover:bg-white/[0.04] hover:border-white/10 transition-all h-full"
+        className="group block rounded-[2rem] border border-line bg-white overflow-hidden hover:border-iris hover:border-iris transition-all h-full"
       >
         {post.heroImage ? (
-          <div className="relative aspect-[16/10] w-full border-b border-white/5 overflow-hidden bg-slate-900">
+          <div className="relative aspect-[16/10] w-full border-b border-line overflow-hidden bg-haze">
             <img
               src={post.heroImage}
               alt=""
               className="absolute inset-0 h-full w-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-brand-bg via-brand-bg/20 to-transparent" />
+            <div className="hidden" />
           </div>
         ) : null}
 
@@ -46,16 +46,16 @@ export default function ContentCard({ post, basePath }: ContentCardProps) {
             ) : (
               <span />
             )}
-            <time className="text-[10px] font-bold uppercase tracking-widest text-slate-500">{formatDate(post.date)}</time>
+            <time className="text-[10px] font-bold uppercase tracking-widest text-muted">{formatDate(post.date)}</time>
           </div>
 
-          <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight text-white leading-snug group-hover:text-brand-accent transition-colors">
+          <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight text-ink leading-snug group-hover:text-brand-accent transition-colors">
             {post.title}
           </h2>
 
           <div className="mt-auto flex items-start justify-between gap-4">
-            <p className="text-slate-400 text-sm md:text-base font-light leading-relaxed flex-1">{post.description}</p>
-            <span className="shrink-0 p-3 rounded-full glass border-white/10 text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-bg transition-colors">
+            <p className="text-muted text-sm md:text-base font-light leading-relaxed flex-1">{post.description}</p>
+            <span className="shrink-0 p-3 rounded-full glass border-line text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-colors">
               <ArrowUpRight className="w-5 h-5" />
             </span>
           </div>

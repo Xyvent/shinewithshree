@@ -1,19 +1,20 @@
 /** Build-time mirror of src/config/site.ts — keep SEO defaults in sync. */
 export const siteConfig = {
   name: "Shree Sharma",
-  brandFull: "Shree Sharma | Shine With Shree",
-  tagline: "Empowerment Catalyst",
+  brandName: "Shine with Shree",
+  brandFull: "Shree Sharma | Shine with Shree",
+  tagline: "Business Growth & Marketing Consultant",
   logoPath: "/brand-profile.png",
   seo: {
-    defaultTitle: "Shree Sharma | Sales Leadership, Enterprise Strategy & Growth",
+    defaultTitle: "Shree Sharma | Business Growth & Marketing Consultant",
     defaultDescription:
-      "Shree Sharma — empowerment catalyst and sales leader. Enterprise sales strategy, team conversion, MEDDIC & value-based selling, and leadership coaching across USA, UAE, and Europe. Shine With Shree.",
+      "Shree Sharma helps businesses win more customers through growth strategy, lead generation, marketing and personal branding. 15+ years in business growth, working with clients across industries worldwide.",
     twitterCard: "summary_large_image",
     personDescription:
-      "Enterprise sales strategy, MEDDIC and value-based selling, leadership coaching across India, USA, UAE, and Europe.",
-    jobTitle: "Sales leader & empowerment catalyst",
+      "Business growth and marketing consultant and keynote speaker: growth and go-to-market strategy, lead generation, performance marketing and personal branding.",
+    jobTitle: "Business Growth & Marketing Consultant",
     homeOgDescription:
-      "Helping leaders transform revenue and teams through high-impact sales strategy, qualification frameworks, and consultative selling. Book a conversation to elevate your sales motion.",
+      "I help businesses win more customers. Growth strategy, lead generation, marketing and personal branding for founders and leadership teams. Book a free growth call.",
   },
   social: {
     linkedin: "https://linkedin.com/in/shinewithshree",
@@ -24,7 +25,7 @@ export const siteConfig = {
   writing: {
     insightsLabel: "Insights",
     insightsDescription:
-      "Long-form frameworks and strategy pieces on enterprise sales, qualification, and leadership.",
+      "Practical articles on business growth, marketing, positioning and personal branding.",
     perspectivesLabel: "Perspectives",
     perspectivesDescription:
       "Shorter field notes and quick takes from the front lines of complex deals.",

@@ -13,7 +13,7 @@ export default function SuccessStoriesPage() {
         description={siteConfig.successStories.description}
         path="/success-stories"
       />
-    <div className="pt-20 min-h-screen">
+    <div className="min-h-screen">
       <section className="section-padding pb-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -27,7 +27,7 @@ export default function SuccessStoriesPage() {
           <h1 className="font-display text-4xl md:text-6xl font-bold tracking-tighter max-w-3xl">
             SUCCESS <span className="text-gradient">STORIES</span>
           </h1>
-          <p className="mt-6 text-lg text-slate-400 max-w-2xl font-light leading-relaxed">
+          <p className="mt-6 text-lg text-muted max-w-2xl font-light leading-relaxed">
             Real engagements where strategy, discipline, and consultative selling moved the needle—from
             stalled cycles to closed wins.
           </p>
@@ -43,9 +43,9 @@ export default function SuccessStoriesPage() {
             >
               <Link
                 to={`/success-stories/${story.slug}`}
-                className="group block rounded-[2rem] border border-white/5 bg-white/[0.02] overflow-hidden hover:bg-white/[0.04] hover:border-white/10 transition-all"
+                className="group block rounded-[2rem] border border-line bg-white overflow-hidden hover:border-iris hover:border-iris transition-all"
               >
-                <div className="relative aspect-[16/10] w-full border-b border-white/5 overflow-hidden bg-slate-900">
+                <div className="relative aspect-[16/10] w-full border-b border-line overflow-hidden bg-haze">
                   {story.thumbnailImage ? (
                     <img
                       src={story.thumbnailImage}
@@ -55,21 +55,21 @@ export default function SuccessStoriesPage() {
                   ) : (
                     <div className={`absolute inset-0 ${story.thumbnailClass}`} />
                   )}
-                  <div className="absolute inset-0 bg-gradient-to-t from-brand-bg via-brand-bg/20 to-transparent" />
+                  <div className="hidden" />
                   <div className="absolute bottom-6 left-6 right-6">
                     <span className="inline-block text-[10px] font-bold uppercase tracking-widest text-brand-accent mb-2">
                       {story.tag}
                     </span>
-                    <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight text-white leading-snug group-hover:text-brand-accent transition-colors">
+                    <h2 className="font-display text-xl md:text-2xl font-bold tracking-tight text-ink leading-snug group-hover:text-brand-accent transition-colors">
                       {story.title}
                     </h2>
                   </div>
                 </div>
                 <div className="p-8 flex items-start justify-between gap-4">
-                  <p className="text-slate-400 text-sm md:text-base font-light leading-relaxed flex-1">
+                  <p className="text-muted text-sm md:text-base font-light leading-relaxed flex-1">
                     {story.subtitle}
                   </p>
-                  <span className="shrink-0 p-3 rounded-full glass border-white/10 text-brand-accent group-hover:bg-brand-accent group-hover:text-brand-bg transition-colors">
+                  <span className="shrink-0 p-3 rounded-full glass border-line text-brand-accent group-hover:bg-brand-accent group-hover:text-white transition-colors">
                     <ArrowUpRight className="w-5 h-5" />
                   </span>
                 </div>

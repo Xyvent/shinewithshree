@@ -15,6 +15,7 @@ import {
   renderContentPostBody,
   renderHomeBody,
   renderListingBody,
+  renderStaticPageBody,
   renderSuccessStoryBody,
 } from "./lib/prerender-body.js";
 import { getSiteDomain, siteConfig } from "./lib/site-config.js";
@@ -52,7 +53,7 @@ function injectHtml(template: string, meta: PageMetaInput, bodyHtml: string, jso
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     ${headMeta}
-    <meta name="theme-color" content="#0F172A" />
+    <meta name="theme-color" content="#FAF8F3" />
     <link rel="icon" type="image/png" href="/brand-profile.png" />
     <link rel="apple-touch-icon" href="/brand-profile.png" />
     ${css}
@@ -89,6 +90,76 @@ async function main() {
     bodyHtml: renderHomeBody(),
     jsonLd: [buildPersonJsonLd()],
   });
+
+  const staticPages = [
+    {
+      routePath: "/services",
+      title: "Services",
+      description:
+        "Growth and go-to-market strategy, lead generation and marketing, personal and founder branding, keynotes and workshops.",
+      intro: "Strategy, marketing and branding that bring in customers.",
+      sections: [
+        {
+          heading: "Services",
+          items: [
+            "Growth & go-to-market strategy",
+            "Lead generation & marketing",
+            "Personal & founder branding",
+            "Keynotes & workshops",
+          ],
+        },
+        { heading: "Ways to work together", items: ["Growth audit", "Project", "Ongoing advisory"] },
+      ],
+    },
+    {
+      routePath: "/about",
+      title: "About Shree Sharma",
+      description:
+        "Shree Sharma has spent 15+ years helping companies win business. Today she helps founders and leadership teams grow, independently.",
+      intro: "I've spent 15 years helping companies win business.",
+      sections: [],
+    },
+    {
+      routePath: "/speaking",
+      title: "Speaking & workshops",
+      description:
+        "Keynotes and workshops on business growth, personal branding and leadership communication for conferences, leadership teams and sales teams.",
+      intro: "Practical talks on growth, branding and leadership communication.",
+      sections: [
+        {
+          heading: "Signature topics",
+          items: [
+            "Why the best business doesn't always win",
+            "Personal branding for leaders",
+            "Leadership communication & executive presence",
+            "Being found in the age of AI search",
+          ],
+        },
+      ],
+    },
+    {
+      routePath: "/contact",
+      title: "Contact",
+      description:
+        "Book a free 30-minute growth call with Shree Sharma, or send an enquiry about consulting, keynotes and workshops.",
+      intro: "Let's talk about growing your business.",
+      sections: [],
+    },
+  ];
+
+  for (const page of staticPages) {
+    routes.push({
+      routePath: page.routePath,
+      meta: {
+        title: `${page.title} | ${siteConfig.name}`,
+        description: page.description,
+        path: page.routePath,
+        type: "website",
+      },
+      bodyHtml: renderStaticPageBody({ title: page.title, intro: page.intro, sections: page.sections }),
+      jsonLd: [buildPersonJsonLd()],
+    });
+  }
 
   routes.push({
     routePath: "/insights",
