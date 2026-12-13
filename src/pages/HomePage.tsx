@@ -150,8 +150,8 @@ export default function HomePage() {
         </div>
         <ol className="flex-[1_1_340px] min-w-0 flex flex-col gap-2.5">
           {career.slice(1).map((c) => (
-            <li key={c.org} className="bg-white border border-line rounded-2xl px-5 py-4 flex justify-between gap-4">
-              <span className="font-display font-bold tracking-[-0.02em]">{c.org}</span>
+            <li key={c.role} className="bg-white border border-line rounded-2xl px-5 py-4 flex justify-between gap-4">
+              <span className="font-display font-bold tracking-[-0.02em]">{c.role}</span>
               <span className="text-sm text-muted whitespace-nowrap">{c.years}</span>
             </li>
           ))}

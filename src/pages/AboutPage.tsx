@@ -46,7 +46,7 @@ export default function AboutPage() {
             had moved into presales, the part of a company that turns a client's problem into a winning proposal.
           </p>
           <p>
-            Over the next decade, at InfoBeans, Wipro and Accenture, I worked on enterprise pursuits for clients across
+            Over the next decade, working with global technology and consulting firms, I led enterprise pursuits for clients across
             the USA, UAE, GCC, UK, Europe and India. I learned what makes a buyer say yes, and how often good companies
             lose because their story is unclear.
           </p>
@@ -63,11 +63,11 @@ export default function AboutPage() {
 
       <section className="bg-haze">
         <div className="container-site py-22">
-          <h2 className="font-display font-extrabold text-[clamp(28px,3.2vw,38px)] tracking-[-0.03em] mb-9">Career</h2>
+          <h2 className="font-display font-extrabold text-[clamp(28px,3.2vw,38px)] tracking-[-0.03em] mb-9">Experience</h2>
           <ol className="flex flex-col gap-3">
             {career.map((c) => (
               <li
-                key={c.org}
+                key={c.role}
                 className={`rounded-2xl px-7 py-6 flex flex-wrap items-baseline gap-x-8 gap-y-2 ${
                   "current" in c && c.current ? "bg-midnight text-white" : "bg-white"
                 }`}
@@ -79,7 +79,7 @@ export default function AboutPage() {
                 </span>
                 <span className="flex-[1_1_300px] min-w-0">
                   <b className="block font-display text-xl tracking-[-0.02em]">{c.role}</b>
-                  <span className={`text-[15px] ${"current" in c && c.current ? "text-glow" : "text-muted"}`}>{c.org}</span>
+                  <span className={`text-[15px] ${"current" in c && c.current ? "text-glow" : "text-muted"}`}>{c.text}</span>
                 </span>
               </li>
             ))}
