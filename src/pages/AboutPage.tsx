@@ -68,19 +68,12 @@ export default function AboutPage() {
             {career.map((c) => (
               <li
                 key={c.org}
-                className={`rounded-2xl px-7 py-6 flex flex-wrap items-baseline gap-x-8 gap-y-2 ${
+                className={`rounded-2xl px-7 py-6 flex flex-col gap-1 ${
                   "current" in c && c.current ? "bg-midnight text-white" : "bg-white"
                 }`}
               >
-                <span
-                  className={`basis-40 shrink-0 font-extrabold ${"current" in c && c.current ? "text-spark" : "text-iris"}`}
-                >
-                  {c.years}
-                </span>
-                <span className="flex-[1_1_300px] min-w-0">
-                  <b className="block font-display text-xl tracking-[-0.02em]">{c.role}</b>
-                  <span className={`text-[15px] ${"current" in c && c.current ? "text-glow" : "text-muted"}`}>{c.org}</span>
-                </span>
+                <b className="block font-display text-xl tracking-[-0.02em]">{c.org}</b>
+                <span className={`text-[15px] ${"current" in c && c.current ? "text-glow" : "text-muted"}`}>{c.role}</span>
               </li>
             ))}
           </ol>

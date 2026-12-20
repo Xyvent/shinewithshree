@@ -126,11 +126,11 @@ export const speakingAudiences = [
 ];
 
 export const career = [
-  { years: "2026 – now", role: "Business Growth & Marketing Consultant", org: "Shine with Shree, independent", current: true },
-  { years: "2023 – 2026", role: "Proposal & Bid Management", org: "Accenture" },
-  { years: "2021 – 2023", role: "Deputy Manager, Presales, Digital Transformation", org: "Wipro" },
-  { years: "2013 – 2021", role: "Presales Manager", org: "InfoBeans" },
-  { years: "2012 – 2013", role: "Business Development Specialist", org: "Cyber Infrastructure" },
+  { role: "Business Growth & Marketing Consultant", org: "Shine with Shree, independent", current: true },
+  { role: "Winning new business for large transformation programs", org: "Accenture" },
+  { role: "Growing digital transformation business with global clients", org: "Wipro" },
+  { role: "Led new client wins and account growth for 8 years", org: "InfoBeans" },
+  { role: "Business development", org: "Cyber Infrastructure" },
 ];
 
 export const values = [
