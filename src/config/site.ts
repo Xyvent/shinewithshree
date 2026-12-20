@@ -19,7 +19,7 @@ export const siteConfig = {
   seo: {
     defaultTitle: "Shree Sharma | Business Growth & Marketing Consultant",
     defaultDescription:
-      "Shree Sharma helps businesses win more customers through growth strategy, lead generation, marketing and personal branding. 15+ years in business growth, working with clients across industries worldwide.",
+      "Shree Sharma helps businesses win more customers through growth strategy, lead generation, marketing and personal branding, drawing on 15 years of helping companies win business.",
     homeOgDescription:
       "I help businesses win more customers. Growth strategy, lead generation, marketing and personal branding for founders and leadership teams. Book a free growth call.",
     twitterCard: "summary_large_image" as const,
@@ -42,12 +42,12 @@ export const siteConfig = {
       "Practical articles on business growth, marketing, positioning and personal branding.",
     perspectivesLabel: "Perspectives",
     perspectivesDescription:
-      "Shorter field notes and quick takes from the front lines of complex deals.",
+      "Short field notes and quick takes on business growth.",
   },
   successStories: {
     title: "Success Stories",
     description:
-      "Real engagements where strategy, discipline, and consultative selling moved the needle—from stalled cycles to closed wins.",
+      "Real engagements where strategy and discipline turned stalled opportunities into closed business.",
   },
 } as const;
 

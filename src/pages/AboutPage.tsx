@@ -9,7 +9,7 @@ export default function AboutPage() {
     <>
       <PageMeta
         title={`About | ${siteConfig.name}`}
-        description="Shree Sharma has spent 15+ years helping companies win business. Today she helps founders and leadership teams grow, independently."
+        description="Shree Sharma has spent 15 years helping companies win business. Today she helps founders and leadership teams grow through strategy, marketing and personal branding."
         path="/about"
       />
 
@@ -21,8 +21,7 @@ export default function AboutPage() {
             I've spent 15 years helping companies win business.
           </h1>
           <p className="text-[19px] leading-relaxed text-muted max-w-[600px]">
-            Now I help founders and leadership teams do the same for themselves: get seen by the right buyers, earn
-            their trust and close the deal.
+            Now I help founders and leadership teams grow, through growth strategy, marketing and personal branding.
           </p>
         </div>
         <div className="flex-[1_1_360px] min-w-0">
@@ -42,21 +41,13 @@ export default function AboutPage() {
         </h2>
         <div className="flex-[2_1_560px] min-w-0 flex flex-col gap-5 text-lg leading-[1.7] text-muted">
           <p>
-            I trained as a computer science engineer and started my career in business development. Within a year I
-            had moved into presales, the part of a company that turns a client's problem into a winning proposal.
-          </p>
-          <p>
-            Over the next decade, at InfoBeans, Wipro and Accenture, I worked on enterprise pursuits for clients across
-            the USA, UAE, GCC, UK, Europe and India. I learned what makes a buyer say yes, and how often good companies
-            lose because their story is unclear.
+            Most of those years were at technology companies including Accenture and Wipro, working with buyers in the
+            USA, UAE, GCC, UK, Europe and India. I saw what makes a buyer say yes, and how often a good company loses
+            because its story is unclear.
           </p>
           <p>
             Alongside that work I coached more than 200 professionals and delivered over 60 workshops on executive
             communication, business storytelling and leadership presence.
-          </p>
-          <p>
-            Today I work independently with businesses of every size and industry, bringing that same discipline to
-            growth strategy, marketing and personal branding.
           </p>
         </div>
       </section>

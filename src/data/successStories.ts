@@ -35,7 +35,7 @@ export const successStories: SuccessStory[] = [
     slug: "stalled-12m-enterprise-win",
     title: "Turning a Stalled $1.2M Deal into a Closed Enterprise Win",
     subtitle: "Digital transformation · enterprise · six-week turnaround",
-    tag: "Enterprise sales",
+    tag: "Revenue growth",
     thumbnailClass:
       "bg-midnight",
     thumbnailImage: story1Art,
@@ -50,7 +50,7 @@ export const successStories: SuccessStory[] = [
       "MEDDIC",
       "Value-based selling",
       "Consultative closing",
-      "Pre-sales motion",
+      "Sales approach",
       "Stakeholder alignment",
       "Enterprise positioning",
     ],
@@ -109,7 +109,7 @@ export const successStories: SuccessStory[] = [
             ],
           },
           {
-            title: "3. Redesigned pre-sales motion",
+            title: "3. Redesigned the sales approach",
             items: [
               "Rebuilt demo around client-specific use cases",
               "Converted generic proposal into problem–solution narrative",
@@ -150,7 +150,7 @@ export const successStories: SuccessStory[] = [
   {
     slug: "team-conversion-18-to-37",
     title: "Scaling Team Conversion Rate from 18% to 37% in 2 Quarters",
-    subtitle: "PreSales & sales · mid-to-large enterprise · team-level transformation",
+    subtitle: "Sales · mid-to-large enterprise · team-level transformation",
     tag: "Team transformation",
     thumbnailClass:
       "bg-glow",
@@ -172,14 +172,14 @@ export const successStories: SuccessStory[] = [
     ],
     meta: [
       { label: "Target segment", value: "Mid-to-large enterprise" },
-      { label: "Focus", value: "PreSales & sales team" },
+      { label: "Focus", value: "Sales & business development team" },
     ],
     sections: [
       {
         title: "Context",
         kicker: "Situation",
         paragraphs: [
-          "A PreSales and sales team handling mid-to-large enterprise opportunities was facing a consistent challenge:",
+          "A sales and business development team handling mid-to-large enterprise opportunities was facing a consistent challenge:",
         ],
         bullets: [
           "High number of qualified leads",

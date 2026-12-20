@@ -98,7 +98,7 @@ export const speakingTopics = [
   {
     format: "Keynote · 45 min",
     title: "Why the best business doesn't always win",
-    text: "What 15 years of enterprise deals reveal about positioning, and how any business can use it to compete on value, not price.",
+    text: "What 15 years of helping companies win business reveal about positioning, and how any business can use it to compete on value, not price.",
   },
   {
     format: "Workshop · half day",
@@ -121,12 +121,12 @@ export const speakingFormats = ["Keynotes", "Panels & fireside chats", "In-house
 export const speakingAudiences = [
   "Founders & business owners",
   "Leadership teams",
-  "Sales & presales teams",
+  "Sales & business development teams",
   "Industry associations",
 ];
 
 export const career = [
-  { role: "Business Growth & Marketing Consultant", org: "Shine with Shree, independent", current: true },
+  { role: "Business Growth & Marketing Consultant", org: "Shine with Shree", current: true },
   { role: "Winning new business for large transformation programs", org: "Accenture" },
   { role: "Growing digital transformation business with global clients", org: "Wipro" },
   { role: "Led new client wins and account growth for 8 years", org: "InfoBeans" },

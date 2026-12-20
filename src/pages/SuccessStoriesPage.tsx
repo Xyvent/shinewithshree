@@ -28,8 +28,7 @@ export default function SuccessStoriesPage() {
             SUCCESS <span className="text-gradient">STORIES</span>
           </h1>
           <p className="mt-6 text-lg text-muted max-w-2xl font-light leading-relaxed">
-            Real engagements where strategy, discipline, and consultative selling moved the needle—from
-            stalled cycles to closed wins.
+            Real engagements where strategy and discipline turned stalled opportunities into closed business.
           </p>
         </motion.div>
 

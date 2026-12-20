@@ -16,7 +16,7 @@ export default function ContentCta() {
         Ready to apply this to your pipeline?
       </h2>
       <p className="text-muted font-light max-w-lg mx-auto mb-8">
-        Book a conversation to discuss enterprise strategy, team coaching, or your next complex deal.
+        Book a call to talk about where your next customers will come from.
       </p>
       <Link
         to="/contact"
