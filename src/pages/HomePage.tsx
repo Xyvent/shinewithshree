@@ -3,7 +3,7 @@ import PageMeta from "../components/PageMeta";
 import CtaPanel from "../components/CtaPanel";
 import profileImage from "../assets/profile.jpeg";
 import { insights } from "../data/content.generated";
-import { career, industries, services, stats, steps, speakingTopics } from "../data/siteContent";
+import { industries, services, stats, steps, speakingTopics } from "../data/siteContent";
 
 const stepStyles = [
   { card: "bg-white", label: "text-iris", text: "text-muted" },
@@ -136,7 +136,7 @@ export default function HomePage() {
 
       {/* About teaser */}
       <section className="container-site pt-18 pb-26 flex flex-wrap gap-14 items-start">
-        <div className="flex-[999_1_480px] min-w-0 flex flex-col gap-5">
+        <div className="max-w-3xl min-w-0 flex flex-col gap-5">
           <p className="eyebrow">About Shree</p>
           <h2 className="font-display font-extrabold text-[clamp(30px,3.4vw,42px)] leading-[1.08] tracking-[-0.035em]">
             15 years on the side of the table where deals are won.
@@ -148,14 +148,6 @@ export default function HomePage() {
           </p>
           <Link to="/about" className="self-start font-bold text-iris hover:text-ink">Read my story →</Link>
         </div>
-        <ol className="flex-[1_1_340px] min-w-0 flex flex-col gap-2.5">
-          {career.slice(1).map((c) => (
-            <li key={c.org} className="bg-white border border-line rounded-2xl px-5 py-4 flex justify-between gap-4">
-              <span className="font-display font-bold tracking-[-0.02em]">{c.org}</span>
-              <span className="text-sm text-muted whitespace-nowrap">{c.years}</span>
-            </li>
-          ))}
-        </ol>
       </section>
 
       {/* Speaking */}
