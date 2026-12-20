@@ -142,9 +142,8 @@ export default function HomePage() {
             15 years on the side of the table where deals are won.
           </h2>
           <p className="text-lg leading-relaxed text-muted">
-            I spent my career in business development, presales and bid management, positioning complex offers for
-            enterprise buyers across the USA, UAE, GCC, UK, Europe and India. Today I bring that experience to
-            businesses of every size, working independently.
+            For 15 years I helped companies win business with buyers across the USA, UAE, GCC, UK, Europe and India.
+            Today I bring that experience to businesses of every size.
           </p>
           <Link to="/about" className="self-start font-bold text-iris hover:text-ink">Read my story →</Link>
         </div>
